@@ -1,4 +1,4 @@
-# Last updated: 12/12/2026, 5:59:48 pm
+# Last updated: 12/12/2026, 6:02:09 pm
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
         ans = 1
@@ -9,11 +9,13 @@ class Solution:
         n = len(z)-3
         ct = 0
         # print(z)
-        for i in range(n,len(z)):
-            if(i == n and ct<1):
-                ans*=10**5
-                ct+=1
-            else:
-                ans = abs(ans*z[i])
-        return ans
+        # for i in range(n,len(z)):
+        #     if(i == n and ct<1):
+        #         ans*=10**5
+        #         ct+=1
+        #     else:
+        #         ans = abs(ans*z[i])
+        m1 = z[n+1]
+        m2 = z[n+2]
+        return abs(m1*m2*10**5)
 
