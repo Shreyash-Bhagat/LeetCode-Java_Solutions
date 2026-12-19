@@ -1,4 +1,4 @@
-# Last updated: 19/12/2026, 2:38:10 pm
+# Last updated: 19/12/2026, 2:42:25 pm
 class Solution:
     def isPrefixString(self, s: str, words: list[str]) -> bool:
 
@@ -7,6 +7,5 @@ class Solution:
         while(len(j) < len(s) and indx < len(words)):
             j+=words[indx]
             indx+=1
-        # print(j)
         return j==s
         
