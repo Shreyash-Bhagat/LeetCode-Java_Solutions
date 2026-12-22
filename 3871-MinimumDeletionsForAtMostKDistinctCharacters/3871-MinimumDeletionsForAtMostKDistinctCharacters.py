@@ -1,4 +1,4 @@
-# Last updated: 22/12/2026, 9:24:33 am
+# Last updated: 22/12/2026, 9:24:52 am
 class Solution:
     def minDeletion(self, s: str, k: int) -> int:
         z = [0]*26
