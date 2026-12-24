@@ -1,4 +1,4 @@
-# Last updated: 24/12/2026, 10:45:09 am
+# Last updated: 24/12/2026, 4:35:54 pm
 class Solution:
     def bulbSwitch(self, n: int) -> int:
         # z = [1]*n
