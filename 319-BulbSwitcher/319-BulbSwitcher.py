@@ -1,4 +1,4 @@
-# Last updated: 24/12/2026, 10:44:00 am
+# Last updated: 24/12/2026, 10:45:09 am
 class Solution:
     def bulbSwitch(self, n: int) -> int:
         # z = [1]*n
@@ -20,5 +20,5 @@ class Solution:
         #         ans+=1
         # return ans
 
-        return math.isqrt(n)
+        return int(n**0.5)
         
