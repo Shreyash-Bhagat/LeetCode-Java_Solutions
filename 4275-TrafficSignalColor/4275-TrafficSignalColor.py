@@ -1,4 +1,4 @@
-# Last updated: 27/12/2026, 12:27:23 pm
+# Last updated: 27/12/2026, 12:34:09 pm
 class Solution:
     def trafficSignal(self, timer: int) -> str:
         if timer == 0:
